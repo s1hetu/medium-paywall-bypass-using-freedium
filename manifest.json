@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Medium → Freedium Mirror Redirect",
+  "version": "1.3",
+  "description": "Redirects Medium URLs to Freedium Mirror automatically.",
+  "permissions": ["declarativeNetRequest", "declarativeNetRequestWithHostAccess", "activeTab"],
+  "host_permissions": [
+    "https://medium.com/*",
+    "https://*.medium.com/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "redirect-rules",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}

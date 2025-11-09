@@ -1,0 +1,10 @@
+# JetBrains/PyCharm
+.idea/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Generated files
+_metadata/
